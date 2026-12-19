@@ -1,0 +1,461 @@
+:root {
+  --bg: #f6f5f2;
+  --surface: #ffffff;
+  --ink: #16161a;
+  --muted: #5a5a66;
+  --accent: #b83b2a;
+  --accent-dark: #8e2a1d;
+  --whatsapp: #1fa855;
+  --whatsapp-dark: #168341;
+  --border: #e2dfd9;
+  --shadow: 0 10px 30px rgba(22, 22, 26, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+}
+
+/* Navigation Ribbon */
+.navbar.ribbon-nav {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  width: 100%;
+  padding: 0;
+  background: #121216;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.ribbon-top {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  width: 100%;
+  padding: 0.85rem 1.25rem;
+  gap: 0.9rem;
+}
+
+.menu-toggle {
+  flex-shrink: 0;
+  margin-left: 0;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 8px;
+  font-size: 1.4rem;
+  line-height: 1;
+  padding: 0.45rem 0.75rem;
+  cursor: pointer;
+}
+
+.menu-toggle:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.ribbon-brand.brand {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  text-align: center;
+  font-size: clamp(1.5rem, 3.8vw, 2.4rem);
+  font-weight: 900;
+  letter-spacing: 0.07em;
+  line-height: 1.05;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.ribbon-brand span {
+  color: #f06552;
+}
+
+.ribbon-spacer {
+  width: 46px;
+  height: 1px;
+}
+
+/* Compact Left Sidebar Drawer */
+.nav-links.ribbon-drawer {
+  position: fixed;
+  top: 68px;
+  left: 0;
+  bottom: 0;
+  width: 250px;
+  max-width: 80vw;
+  z-index: 210;
+  display: flex;
+  flex-direction: column;
+  padding: 0.85rem 0.75rem;
+  gap: 0.35rem;
+  background: #0d1638;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 8px 0 24px rgba(0, 0, 0, 0.28);
+  overflow-y: auto;
+  transform: translateX(-100%);
+  transition: transform 0.22s ease;
+}
+
+.nav-links.ribbon-drawer.open {
+  transform: translateX(0);
+}
+
+.nav-btn {
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  color: #e6e9f5;
+  border: none;
+  border-radius: 8px;
+  padding: 0.72rem 0.9rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nav-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.nav-btn.active {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+/* Split Left / Right Hero Slideshow */
+.hero-slider.hero-container-bg.hero-split {
+  position: relative;
+  width: 100%;
+  min-height: clamp(380px, 60vh, 580px);
+  padding: 1.25rem;
+  overflow: hidden;
+  background: #141418;
+  display: flex;
+  align-items: flex-end;
+}
+
+.hero-split-grid {
+  position: relative;
+  width: 100%;
+  min-height: clamp(355px, 56vh, 540px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+  z-index: 1;
+}
+
+.hero-pane {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #1d1d24;
+  display: flex;
+  align-items: flex-end;
+}
+
+.hero-pane-right {
+  padding: 0.75rem;
+}
+
+.hero-pane .slide-bg {
+  position: absolute;
+  inset: 0;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  transition: opacity 0.6s ease, padding 15s linear;
+}
+
+.hero-pane-right .slide-bg-right {
+  inset: 0.75rem;
+  border-radius: 10px;
+}
+
+.pane-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top,
+      rgba(14, 14, 18, 0.88) 0%,
+      rgba(14, 14, 18, 0.35) 58%,
+      rgba(14, 14, 18, 0.1) 100%);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.pane-overlay-right {
+  inset: 0.75rem;
+  border-radius: 10px;
+}
+
+.pane-content {
+  position: relative;
+  z-index: 3;
+  padding: 1.25rem;
+  color: #ffffff;
+  width: 100%;
+}
+
+.pane-content h1,
+.pane-content h2 {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.35rem, 2.4vw, 2.1rem);
+  line-height: 1.15;
+}
+
+.pane-content p {
+  margin: 0 0 0.85rem;
+  font-size: 0.95rem;
+  color: #ececf2;
+}
+
+.pane-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.pane-actions .btn-primary {
+  margin-right: 0;
+}
+
+.slider-dots {
+  position: absolute;
+  right: 2.25rem;
+  bottom: 2.1rem;
+  z-index: 4;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+}
+
+.dot.active {
+  width: 24px;
+  background: #ffffff;
+}
+
+/* Layout & Typography */
+.container {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem;
+}
+
+.section-title {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.5rem, 2.5vw, 2.1rem);
+}
+
+.section-subtitle {
+  margin: 0 0 1.75rem;
+  color: var(--muted);
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.7rem 1.25rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #ffffff;
+  margin-right: 0.65rem;
+}
+
+.btn-primary:hover {
+  background: var(--accent-dark);
+}
+
+.btn-outline {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.btn-whatsapp {
+  background: var(--whatsapp);
+  color: #ffffff;
+}
+
+.btn-whatsapp:hover {
+  background: var(--whatsapp-dark);
+}
+
+/* Product Grid & Cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1.1rem;
+}
+
+.card-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  background: rgba(184, 59, 42, 0.1);
+  padding: 0.2rem 0.55rem;
+  border-radius: 999px;
+  margin-bottom: 0.5rem;
+}
+
+.card h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.15rem;
+}
+
+.card-price {
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 0.6rem;
+}
+
+.card-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+/* Forms & FAQ */
+.form-box,
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+  margin-bottom: 2rem;
+}
+
+.form-box h3 {
+  margin: 0 0 1rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 0.85rem;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  background: #ffffff;
+  color: var(--ink);
+}
+
+.faq-item {
+  margin-bottom: 1rem;
+}
+
+.faq-item h4 {
+  margin: 0 0 0.4rem;
+}
+
+.faq-item p {
+  margin: 0;
+  color: var(--muted);
+}
+
+/* Floating WhatsApp & Footer */
+.whatsapp-float {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 90;
+  background: var(--whatsapp);
+  color: #ffffff;
+  padding: 0.8rem 1.15rem;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 10px 24px rgba(22, 131, 65, 0.35);
+}
+
+.whatsapp-float:hover {
+  background: var(--whatsapp-dark);
+}
+
+.footer {
+  margin-top: 3rem;
+  padding: 2rem 1.25rem;
+  text-align: center;
+  background: #121216;
+  color: #d7d7de;
+}
+
+@media (max-width: 768px) {
+  .hero-split-grid {
+    grid-template-columns: 1fr;
+  }
+}
