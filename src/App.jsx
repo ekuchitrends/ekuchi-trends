@@ -289,7 +289,7 @@ export default function App() {
             className="brand ribbon-brand"
             onClick={() => handleNavigate("home")}
           >
-            EKUCHI <span>TRENDS</span>
+            EKUCH <span>TRENDS</span>
           </button>
           <span className="ribbon-spacer" aria-hidden="true" />
         </div>
