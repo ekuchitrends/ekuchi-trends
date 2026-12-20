@@ -16,6 +16,17 @@ import {
 } from "firebase/firestore";
 import { auth, db } from "./firebase";
 
+import { HashRouter, Routes, Route } from 'react-router-dom';
+
+function App() {
+  return (
+    <HashRouter>
+      {/* Keep all your existing <Routes> inside here */}
+    </HashRouter>
+  );
+}
+
+
 import glassesImg from "./assets/IMG-20261213-WA0022.jpg";
 import redBowBagImg from "./assets/IMG-20261219-WA0001.jpg";
 import brownBagImg from "./assets/IMG-20261219-WA0002.jpg";
