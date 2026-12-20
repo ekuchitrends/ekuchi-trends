@@ -289,7 +289,19 @@ export default function App() {
             className="brand ribbon-brand"
             onClick={() => handleNavigate("home")}
           >
-            EKUCH <span>TRENDS</span>
+            <div style={{ display: "flex", alignItems: "center", gap: "10px" }}>
+              <img
+                src="logo.png.webp"
+                alt="Ekuch Trends Logo"
+                style={{
+                  height: "36px",
+                  width: "36px",
+                  objectFit: "contain",
+                  borderRadius: "4px",
+                }}
+              />
+              EKUCH <span>TRENDS</span>
+            </div>
           </button>
           <span className="ribbon-spacer" aria-hidden="true" />
         </div>
@@ -694,16 +706,16 @@ export default function App() {
           <div className="faq-item">
             <h4>Do you deliver across Zambia?</h4>
             <p>
-              Yes—local pickup we use Platnum Couries. Message us on WhatsApp ({DISPLAY_PHONE})
-              to confirm delivery costs.
+              Yes—local pickup we use Platnum Couries. Message us on WhatsApp (
+              {DISPLAY_PHONE}) to confirm delivery costs.
             </p>
           </div>
           <div className="faq-item">
             <h4>Do you serve neighbouring countries?</h4>
             <p>
-              When needs arise but not much! Customers from DRC, Malawi, Tanzania, Zimbabwe, and nearby
-              regions are welcome to reach out on WhatsApp to arrange
-              cross-border transport options.
+              When needs arise but not much! Customers from DRC, Malawi,
+              Tanzania, Zimbabwe, and nearby regions are welcome to reach out on
+              WhatsApp to arrange cross-border transport options.
             </p>
           </div>
         </section>
@@ -724,7 +736,7 @@ export default function App() {
             <p style={{ marginBottom: "1.5rem" }}>
               <strong>Email:</strong>{" "}
               <a
-                href={gmailComposeLink("Inquiry - Ekuchi Trends")}
+                href={gmailComposeLink("Inquiry - Ekuch Trends")}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -735,7 +747,7 @@ export default function App() {
               <a
                 className="btn btn-whatsapp"
                 href={whatsappLink(
-                  "Hello Ekuchi Trends! I'd like to get in touch.",
+                  "Hello Ekuch Trends! I'd like to get in touch.",
                 )}
                 target="_blank"
                 rel="noreferrer"
@@ -744,7 +756,7 @@ export default function App() {
               </a>
               <a
                 className="btn btn-primary"
-                href={gmailComposeLink("Inquiry - Ekuchi Trends")}
+                href={gmailComposeLink("Inquiry - Ekuch Trends")}
                 target="_blank"
                 rel="noreferrer"
               >
@@ -766,7 +778,7 @@ export default function App() {
       {/* Floating WhatsApp Button */}
       <a
         className="whatsapp-float"
-        href={whatsappLink("Hello Ekuchi Trends!")}
+        href={whatsappLink("Hello Ekuch Trends!")}
         target="_blank"
         rel="noreferrer"
       >
