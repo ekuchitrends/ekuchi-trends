@@ -352,7 +352,7 @@ export default function App() {
                     <a
                       className="btn btn-outline"
                       href={whatsappLink(
-                        `Hello Ekuchi Trends! I saw "${leftSlide.title}" and would like to inquire.`,
+                        `Hello Ekuch Trends! I saw "${leftSlide.title}" and would like to inquire.`,
                       )}
                       target="_blank"
                       rel="noreferrer"
@@ -390,7 +390,7 @@ export default function App() {
                     <a
                       className="btn btn-outline"
                       href={whatsappLink(
-                        `Hello Ekuchi Trends! I saw "${rightSlide.title}" and would like to inquire.`,
+                        `Hello Ekuch Trends! I saw "${rightSlide.title}" and would like to inquire.`,
                       )}
                       target="_blank"
                       rel="noreferrer"
@@ -439,7 +439,7 @@ export default function App() {
                         <a
                           className="btn btn-whatsapp"
                           href={whatsappLink(
-                            `Hi Ekuchi Trends, I am interested in: ${item.name} (${item.price || "price inquiry"}).`,
+                            `Hi Ekuch Trends, I am interested in: ${item.name} (${item.price || "price inquiry"}).`,
                           )}
                           target="_blank"
                           rel="noreferrer"
@@ -603,7 +603,7 @@ export default function App() {
                       <a
                         className="btn btn-whatsapp"
                         href={whatsappLink(
-                          `Hello Ekuchi Trends! I want to ask about "${item.name}" (${item.price || "price inquiry"}).`,
+                          `Hello Ekuch Trends! I want to ask about "${item.name}" (${item.price || "price inquiry"}).`,
                         )}
                         target="_blank"
                         rel="noreferrer"
@@ -660,10 +660,10 @@ export default function App() {
       {/* ABOUT PAGE */}
       {page === "about" && (
         <section className="container">
-          <h2 className="section-title">About Ekuchi Trends</h2>
+          <h2 className="section-title">About Ekuch Trends</h2>
           <div className="form-box">
             <p style={{ marginBottom: "1rem" }}>
-              <strong>Ekuchi Trends</strong> is a personal business created to
+              <strong>Ekuch Trends</strong> is a personal business created to
               showcase and advertise quality, trendy, and affordable goods
               directly to customers in <strong>Zambia</strong> and neighbouring
               countries.
@@ -694,15 +694,14 @@ export default function App() {
           <div className="faq-item">
             <h4>Do you deliver across Zambia?</h4>
             <p>
-              Yes—local pickup and courier/bus delivery can be arranged
-              depending on your town. Message us on WhatsApp ({DISPLAY_PHONE})
+              Yes—local pickup we use Platnum Couries. Message us on WhatsApp ({DISPLAY_PHONE})
               to confirm delivery costs.
             </p>
           </div>
           <div className="faq-item">
             <h4>Do you serve neighbouring countries?</h4>
             <p>
-              Yes! Customers from DRC, Malawi, Tanzania, Zimbabwe, and nearby
+              When needs arise but not much! Customers from DRC, Malawi, Tanzania, Zimbabwe, and nearby
               regions are welcome to reach out on WhatsApp to arrange
               cross-border transport options.
             </p>
@@ -776,7 +775,7 @@ export default function App() {
 
       <footer className="footer">
         <p>
-          © {new Date().getFullYear()} Ekuchi Trends · Serving Zambia &
+          © {new Date().getFullYear()} Ekuch Trends · Serving Zambia &
           Neighbouring Countries
         </p>
         <p style={{ fontSize: "0.85rem", marginTop: "0.4rem" }}>
